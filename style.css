@@ -48,16 +48,16 @@ footer {
 }
 
 .dropdown-menu {
-  display: none;
   position: absolute;
   top: 100%;
   z-index: 1100;
   width: 15rem;
   background-color: white;
+  visibility: hidden;
 }
 
 .dropdown-menu.open {
-  display: block;
+  visibility: visible;
 }
 
 .dropdown-menu-list {

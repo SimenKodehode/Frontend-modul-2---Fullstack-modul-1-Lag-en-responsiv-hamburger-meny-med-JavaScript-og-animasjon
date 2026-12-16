@@ -1,0 +1,27 @@
+/* CSS RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #dbeafe;
+}
+
+header {
+  height: 5vh;
+  background-color: #87ceeb;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+main {
+  height: 90vh;
+}
+
+footer {
+  min-height: 5vh;
+  background-color: #87ceeb;
+}

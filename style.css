@@ -47,17 +47,34 @@ footer {
   transform: rotate(270deg);
 }
 
+/* dropdown menu styling. hidden by default */
 .dropdown-menu {
   position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
   z-index: 1100;
-  width: 15rem;
+  width: 5rem;
   background-color: white;
   visibility: hidden;
+  margin-top: 1rem;
+
+  clip-path: inset(0 0 100% 0);
+  transition:
+    clip-path 0.4s ease,
+    visibility 0s 0.4s;
 }
 
+/* Dropdown menu open state */
 .dropdown-menu.open {
   visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path 0.4s ease,
+    visibility 0s;
 }
 
 .dropdown-menu-list {

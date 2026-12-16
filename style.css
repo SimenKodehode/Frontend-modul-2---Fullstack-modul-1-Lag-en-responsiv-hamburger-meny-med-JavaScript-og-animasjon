@@ -28,7 +28,9 @@ footer {
 
 .dropdown-menu-container {
   position: relative;
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
   z-index: 1000;
 }
 
@@ -57,10 +59,13 @@ footer {
   left: 50%;
   transform: translateX(-50%);
   z-index: 1100;
-  width: 5rem;
-  background-color: white;
+  width: 6rem;
+  height: 10rem;
   visibility: hidden;
-  margin-top: 1rem;
+  margin-top: 0.2rem;
+
+  background-color: #cbd3e8;
+  border-radius: 0.5rem;
 
   clip-path: inset(0 0 100% 0);
   transition:
@@ -77,8 +82,9 @@ footer {
     visibility 0s;
 }
 
-.dropdown-menu-list {
+.dropdown-menu-list li {
   list-style: none;
+  margin-bottom: 1rem;
 }
 
 /* Burger button bars styling */

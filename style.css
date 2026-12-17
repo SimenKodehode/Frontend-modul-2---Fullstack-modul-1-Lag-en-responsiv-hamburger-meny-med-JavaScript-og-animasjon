@@ -7,6 +7,7 @@
 
 body {
   background-color: #dbeafe;
+  font-family: system-ui, sans-serif;
 }
 
 header {
@@ -59,7 +60,7 @@ footer {
   top: 100%;
   right: 0;
   z-index: 1100;
-  width: 6rem;
+  width: fit-content;
   padding: 0.5rem;
   visibility: hidden;
   margin-top: 0.2rem;

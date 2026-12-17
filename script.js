@@ -7,3 +7,9 @@ burgerButton.addEventListener("click", () => {
   burgerButton.setAttribute("aria-expanded", isOpen);
   burgerButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
 });
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && burgerButton.classList.contains("open")) {
+    burgerButton.click();
+  }
+});

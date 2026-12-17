@@ -21,6 +21,8 @@ header {
 
 main {
   height: 86vh;
+  display: flex;
+  justify-content: center;
 }
 
 footer {
@@ -108,7 +110,7 @@ footer {
 }
 
 .fluff {
-  padding: 5rem;
+  margin-top: 2rem;
 }
 .fluff p {
   margin-top: 3rem;

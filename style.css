@@ -60,7 +60,7 @@ footer {
   transform: translateX(-50%);
   z-index: 1100;
   width: 6rem;
-  height: 10rem;
+  padding: 0.5rem;
   visibility: hidden;
   margin-top: 0.2rem;
 
@@ -87,13 +87,15 @@ footer {
   margin: 1rem auto;
 }
 
-.dropdown-menu-list li a {
+.dropdown-menu-list a {
+  display: block;
   font-style: none;
   text-decoration: none;
   color: navy;
+  padding: 0.5rem 1rem;
 }
 
-.dropdown-menu-list li:hover {
+.dropdown-menu-list li a:hover {
   background-color: rgba(0, 0, 0, 0.1);
 }
 

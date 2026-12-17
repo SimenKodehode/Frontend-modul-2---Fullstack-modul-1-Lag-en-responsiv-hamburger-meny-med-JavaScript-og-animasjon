@@ -17,12 +17,18 @@
     <header>
       <img src="media/logo.png" alt="logo" class="logo" />
       <div class="dropdown-menu-container">
-        <button class="burger-button">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+        <button
+          class="burger-button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="dropdown-menu"
+        >
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
         </button>
-        <nav class="dropdown-menu" id="dropdown-menu">
+
+        <nav class="dropdown-menu" id="dropdown-menu" aria-label="Main menu">
           <ul class="dropdown-menu-list">
             <li><a href="#">Home</a></li>
             <li><a href="#">Store</a></li>

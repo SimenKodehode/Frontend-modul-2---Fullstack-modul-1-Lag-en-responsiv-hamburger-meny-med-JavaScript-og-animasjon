@@ -97,7 +97,8 @@ footer {
   padding: 0.5rem 1rem;
 }
 
-.dropdown-menu-list li a:hover {
+.dropdown-menu-list a:hover,
+.dropdown-menu-list a:focus-visible {
   background-color: rgba(0, 0, 0, 0.1);
 }
 

@@ -15,6 +15,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 90%;
 }
 
 main {
@@ -112,4 +113,8 @@ footer {
 }
 .fluff p {
   margin-top: 3rem;
+}
+
+.logo {
+  height: 100%;
 }

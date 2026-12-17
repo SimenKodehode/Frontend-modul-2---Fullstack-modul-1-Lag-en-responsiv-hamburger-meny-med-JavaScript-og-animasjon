@@ -90,6 +90,7 @@ footer {
 .dropdown-menu-list li a {
   font-style: none;
   text-decoration: none;
+  color: navy;
 }
 
 .dropdown-menu-list li:hover {

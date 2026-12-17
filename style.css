@@ -10,7 +10,7 @@ body {
 }
 
 header {
-  height: 10vh;
+  height: 7vh;
   background-color: #87ceeb;
   display: flex;
   align-items: center;
@@ -18,11 +18,11 @@ header {
 }
 
 main {
-  height: 90vh;
+  height: 86vh;
 }
 
 footer {
-  min-height: 5vh;
+  min-height: 7vh;
   background-color: #87ceeb;
 }
 
@@ -102,4 +102,11 @@ footer {
   height: 0.2rem;
   background: navy;
   border-radius: 0.2rem;
+}
+
+.fluff {
+  padding: 5rem;
+}
+.fluff p {
+  margin-top: 3rem;
 }

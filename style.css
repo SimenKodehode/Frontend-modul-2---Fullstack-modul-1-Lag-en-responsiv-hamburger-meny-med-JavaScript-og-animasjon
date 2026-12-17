@@ -12,6 +12,7 @@ body {
 
 header {
   height: 7vh;
+  min-height: 3.5rem;
   background-color: #87ceeb;
   display: flex;
   align-items: center;
@@ -47,6 +48,7 @@ footer {
   border: none;
   background-color: transparent;
   transition: 0.3s ease-in-out;
+  cursor: pointer;
 }
 
 .burger-button.open {

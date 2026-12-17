@@ -111,6 +111,7 @@ footer {
 
 .fluff {
   margin-top: 2rem;
+  padding: 0 1.5rem;
 }
 .fluff p {
   margin-top: 1.5rem;
@@ -118,4 +119,10 @@ footer {
 
 .logo {
   height: 80%;
+}
+
+@media (max-width: 600px) {
+  .fluff {
+    text-align: center;
+  }
 }

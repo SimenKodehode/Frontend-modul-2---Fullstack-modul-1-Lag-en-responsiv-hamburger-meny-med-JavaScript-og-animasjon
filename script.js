@@ -2,6 +2,8 @@ const burgerButton = document.querySelector(".burger-button");
 const dropDownMenu = document.querySelector(".dropdown-menu");
 
 burgerButton.addEventListener("click", () => {
-  burgerButton.classList.toggle("open");
+  const isOpen = burgerButton.classList.toggle("open");
   dropDownMenu.classList.toggle("open");
+  burgerButton.setAttribute("aria-expanded", isOpen);
+  burgerButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
 });
